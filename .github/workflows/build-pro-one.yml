@@ -40,7 +40,9 @@ jobs:
           echo "✓ Keystore file created"
           
       - name: Build Calculator Pro variant
-        run: ./gradlew assembleCalcProRelease
+        run: |
+          chmod +x ./gradlew
+          ./gradlew assembleCalcProRelease
           
       - name: Verify APK were built
         run: |
